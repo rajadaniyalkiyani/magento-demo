@@ -1,0 +1,16 @@
+services:
+  ai-assistant:
+    build: .
+    image: neuraldatabase/magento-ai-assistant:v1
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    networks:
+      - default
+      - magento_default
+    restart: always
+
+networks:
+  magento_default:
+    external: true
