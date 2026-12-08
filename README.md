@@ -253,6 +253,4 @@ If the public IP changed, update Magento's base URL (step 2) and `MAGENTO_URL` i
 
 ---
 
-## 📄 License
 
-Add a license of your choice (for example MIT) before sharing publicly.
