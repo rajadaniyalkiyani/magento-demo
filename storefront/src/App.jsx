@@ -93,7 +93,7 @@ export default function App() {
     <>
       <header className="header">
         <div className="wrap">
-          <div className="logo">Demo<span>Store</span></div>
+          <div className="logo">Your<span>Store</span></div>
           <input className="search" placeholder="Search products..."
             value={searchInput} onChange={e => setSearchInput(e.target.value)} />
         </div>
